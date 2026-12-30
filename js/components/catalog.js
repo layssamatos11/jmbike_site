@@ -1,4 +1,4 @@
-import { categories, waLink } from '../data.js';
+import { categories, waLink, WA_ICON } from '../data.js';
 
 export function initCatalog() {
   const catsEl = document.getElementById('cats');
@@ -11,7 +11,7 @@ export function initCatalog() {
     d.innerHTML =
       `<div class="ph"><img loading="lazy" src="${c.img}" alt="${c.alt}"></div>` +
       `<div class="bd"><h3>${c.t}</h3><p>${c.p}</p>` +
-      `<a target="_blank" rel="noopener" href="${waLink(c.m)}">Consultar no WhatsApp →</a></div>`;
+      `<a target="_blank" rel="noopener" href="${waLink(c.m)}">${WA_ICON}Consultar no WhatsApp</a></div>`;
     catsEl.appendChild(d);
   });
 }

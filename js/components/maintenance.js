@@ -1,4 +1,4 @@
-import { services, signs, waLink } from '../data.js';
+import { services, signs, waLink, WA_ICON } from '../data.js';
 
 export function initMaintenance() {
   const chipsEl = document.getElementById('svcChips');
@@ -71,7 +71,7 @@ export function initChecklist() {
     verdict.innerHTML =
       `<b>${t}</b>` +
       `<p style="color:var(--mut);margin:6px 0 16px">${sub}</p>` +
-      `<a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(msg)}">Agendar avaliação no WhatsApp →</a>`;
+      `<a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(msg)}">${WA_ICON}Agendar avaliação no WhatsApp</a>`;
     verdict.classList.add('show');
   }
 
