@@ -1,0 +1,17 @@
+import { categories, waLink } from '../data.js';
+
+export function initCatalog() {
+  const catsEl = document.getElementById('cats');
+  if (!catsEl) return;
+
+  categories.forEach((c, i) => {
+    const d = document.createElement('article');
+    d.className = 'cat';
+    d.style.setProperty('--d', `${i * 80}ms`);
+    d.innerHTML =
+      `<div class="ph"><img loading="lazy" src="${c.img}" alt="${c.alt}"></div>` +
+      `<div class="bd"><h3>${c.t}</h3><p>${c.p}</p>` +
+      `<a target="_blank" rel="noopener" href="${waLink(c.m)}">Consultar no WhatsApp →</a></div>`;
+    catsEl.appendChild(d);
+  });
+}
