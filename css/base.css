@@ -1,5 +1,5 @@
-:root{color-scheme:dark;--bg:#070a07;--panel:#0e140e;--panel2:#131c12;--ink:#f4f7f0;--mut:#a9b8a4;--grn:#37d148;--grn2:#8dff57;--wa:#22c55e;--line:rgba(141,255,87,.18)}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.55;overflow-x:hidden;padding-bottom:76px}
+:root{color-scheme:dark;--bg:#070a07;--panel:#0e140e;--panel2:#131c12;--ink:#f4f7f0;--mut:#a9b8a4;--grn:#37d148;--grn2:#8dff57;--wa:#22c55e;--line:rgba(141,255,87,.18);--netlify-badge:58px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.55;overflow-x:hidden;padding-bottom:calc(84px + var(--netlify-badge))}
 img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
 .svg-sprite{position:absolute;left:-9999px;width:16px;height:16px;overflow:hidden}
 .wa-ico{width:1.15em;height:1.15em;flex:0 0 auto;fill:currentColor;display:inline-block;vertical-align:-.15em}

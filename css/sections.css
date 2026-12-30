@@ -86,7 +86,7 @@ h1 .stroke{color:transparent;-webkit-text-stroke:2.5px var(--grn2)}
 footer{border-top:1px solid var(--line);padding:40px 0 30px;color:var(--mut);font-size:14.5px}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot b{color:var(--ink);font-size:19px;font-style:italic;text-transform:uppercase}
-.sticky{position:fixed;right:0;bottom:0;left:auto;z-index:50;display:flex;justify-content:flex-end;pointer-events:none;padding:8px 14px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:none}
+.sticky{position:fixed;right:0;bottom:var(--netlify-badge);left:auto;z-index:50;display:flex;justify-content:flex-end;pointer-events:none;padding:8px 14px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:none}
 .sticky a{pointer-events:auto;display:inline-flex;justify-content:center;align-items:center;gap:8px;background:linear-gradient(135deg,var(--grn2),var(--wa));color:#04150a;font-weight:800;text-transform:uppercase;border-radius:999px;min-height:44px;padding:10px 16px;font-size:13px;letter-spacing:.02em;box-shadow:0 8px 22px rgba(55,209,72,.38);animation:breathe 2.4s ease-in-out infinite;white-space:nowrap}
 .sticky a .wa-ico{width:18px;height:18px}
 @keyframes breathe{50%{transform:scale(1.015)}}
@@ -122,7 +122,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 30px;color:var(--mut);fon
   .foot{flex-direction:column}
   .btn{width:100%;justify-content:center;min-height:50px;padding:12px 18px;font-size:13.5px}
   .result > div{flex-direction:column}
-  .sticky{padding:8px 12px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .sticky{bottom:var(--netlify-badge);padding:8px 12px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .sticky a{width:auto}
   .sticky a{font-size:12px;padding:10px 14px;min-height:44px}
 }
