@@ -58,7 +58,7 @@ export function initMaintenance() {
     b.type = 'button';
     b.className = 'chip';
     b.setAttribute('aria-pressed', 'false');
-    b.textContent = s.t;
+    b.innerHTML = `<svg class="ico" aria-hidden="true"><use href="#${s.ic}"></use></svg><span>${s.t}</span>`;
     b.onclick = () => {
       if (!chosen.delete(s)) chosen.add(s);
       const on = chosen.has(s);

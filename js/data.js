@@ -66,22 +66,22 @@ export function quizRecommend(answers) {
 }
 
 export const categories = [
- {img:'assets/images/img-04.jpg',alt:'Fileira de bicicletas expostas dentro da JM Bike',pos:'center',t:'Bikes',p:'Pra cidade, trilha e trabalho: bike certa pro seu pedal e pro seu bolso.',m:'Olá, JM Bike! Quero ver as bikes que vocês têm hoje. Pode me mostrar as opções?'},
- {img:'assets/images/img-05.jpg',alt:'Bicicletas infantis azuis com cestinha rosa dentro da JM Bike',pos:'center',t:'Infantil',p:'Bike no tamanho certo pra criança pedalar segura — e crescer pedalando.',m:'Olá, JM Bike! Procuro uma bike infantil. Quais tamanhos vocês têm?'},
- {img:'assets/images/img-06.jpg',alt:'Vitrines e prateleiras de peças e acessórios dentro da JM Bike',pos:'left center',t:'Peças',p:'Corrente, freio, pneu, câmbio e o que mais sua bike precisar pra rodar redonda.',m:'Olá, JM Bike! Preciso de uma peça pra minha bike. Pode me ajudar?'},
- {img:'assets/images/img-06.jpg',alt:'Capacetes, camisas e roupas de ciclismo na parede da JM Bike',pos:'right center',t:'Capacetes e roupas',p:'Capacete, camisa e acessórios pra pedalar protegido e confortável.',m:'Olá, JM Bike! Quero ver capacetes e roupas de ciclismo. O que vocês têm?'},
- {img:'assets/images/img-03.jpg',alt:'Oficina da JM Bike com bicicletas no suporte de manutenção e bancada de peças',pos:'center',t:'Manutenção',p:'Revisão, freio, câmbio e regulagem geral pra sua bike voltar a rodar redonda.',m:'Olá, JM Bike! Quero manutenção/revisão na minha bike. Quando posso levar?'}
+ {img:'assets/images/img-04.jpg',alt:'Fileira de bicicletas expostas dentro da JM Bike',pos:'center',ic:'i-bike',t:'Bikes',p:'Pra cidade, trilha e trabalho: bike certa pro seu pedal e pro seu bolso.',m:'Olá, JM Bike! Quero ver as bikes que vocês têm hoje. Pode me mostrar as opções?'},
+ {img:'assets/images/img-05.jpg',alt:'Bicicletas infantis azuis com cestinha rosa dentro da JM Bike',pos:'center',ic:'i-child',t:'Infantil',p:'Bike no tamanho certo pra criança pedalar segura — e crescer pedalando.',m:'Olá, JM Bike! Procuro uma bike infantil. Quais tamanhos vocês têm?'},
+ {img:'assets/images/img-06.jpg',alt:'Vitrines e prateleiras de peças e acessórios dentro da JM Bike',pos:'left center',ic:'i-gear',t:'Peças',p:'Corrente, freio, pneu, câmbio e o que mais sua bike precisar pra rodar redonda.',m:'Olá, JM Bike! Preciso de uma peça pra minha bike. Pode me ajudar?'},
+ {img:'assets/images/img-06.jpg',alt:'Capacetes, camisas e roupas de ciclismo na parede da JM Bike',pos:'right center',ic:'i-helmet',t:'Capacetes e roupas',p:'Capacete, camisa e acessórios pra pedalar protegido e confortável.',m:'Olá, JM Bike! Quero ver capacetes e roupas de ciclismo. O que vocês têm?'},
+ {img:'assets/images/img-03.jpg',alt:'Oficina da JM Bike com bicicletas no suporte de manutenção e bancada de peças',pos:'center',ic:'i-wrench',t:'Manutenção',p:'Revisão, freio, câmbio e regulagem geral pra sua bike voltar a rodar redonda.',m:'Olá, JM Bike! Quero manutenção/revisão na minha bike. Quando posso levar?'}
 ];
 
 // sign: true = é um sinal de desgaste e conta para o aviso "sua bike pede revisão".
 export const services = [
-  {t:'Freio falhando ou com barulho',sign:true},
-  {t:'Marcha pulando ou travando',sign:true},
-  {t:'Corrente gasta ou caindo',sign:true},
-  {t:'Pneu furado, murcho ou careca',sign:true},
-  {t:'Roda empenada ou balançando',sign:true},
-  {t:'Barulho estranho',sign:true},
-  {t:'Mais de 6 meses sem revisão',sign:true},
-  {t:'Revisão completa',sign:false},
-  {t:'Não sei — quero avaliação',sign:false}
+  {t:'Freio falhando ou com barulho',sign:true,ic:'i-brake'},
+  {t:'Marcha pulando ou travando',sign:true,ic:'i-shift'},
+  {t:'Corrente gasta ou caindo',sign:true,ic:'i-chain'},
+  {t:'Pneu furado, murcho ou careca',sign:true,ic:'i-tire'},
+  {t:'Roda empenada ou balançando',sign:true,ic:'i-wheel'},
+  {t:'Barulho estranho',sign:true,ic:'i-noise'},
+  {t:'Mais de 6 meses sem revisão',sign:true,ic:'i-calendar'},
+  {t:'Revisão completa',sign:false,ic:'i-wrench'},
+  {t:'Não sei — quero avaliação',sign:false,ic:'i-help'}
 ];

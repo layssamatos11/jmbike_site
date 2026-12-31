@@ -5,7 +5,8 @@
 .logo-original.logo-original-foot{height:84px;margin-bottom:12px}
 .foot-brand{display:inline-flex;align-items:center;gap:8px}
 .site-nav{display:flex;gap:8px;flex-wrap:wrap}
-.site-nav a{padding:10px 12px;border-radius:999px;font-weight:700;font-size:14px;color:var(--mut)}
+.site-nav a{display:inline-flex;align-items:center;gap:6px;padding:10px 12px;border-radius:999px;font-weight:700;font-size:14px;color:var(--mut)}
+.site-nav .ico{width:16px;height:16px;color:var(--grn2)}
 .site-nav a:hover{color:var(--ink);background:rgba(141,255,87,.08)}
 .nav-toggle{display:none;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink);border-radius:999px;min-height:42px;padding:8px 14px;font:inherit;font-weight:800}
 .hero{position:relative;min-height:calc(92svh - var(--topbar));display:flex;align-items:flex-end;overflow:hidden}
@@ -28,7 +29,8 @@ h1 .stroke{color:var(--grn2)}
 .hero p{font-size:clamp(17px,2.6vw,21px);color:#dfe9da;max-width:560px}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .hero-facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
-.fact{background:rgba(10,16,10,.72);border:1px solid var(--line);border-radius:14px;padding:10px 16px;backdrop-filter:blur(8px);font-size:14px}
+.fact{display:inline-flex;align-items:center;gap:8px;background:rgba(10,16,10,.72);border:1px solid var(--line);border-radius:14px;padding:10px 16px;backdrop-filter:blur(8px);font-size:14px}
+.fact .ico{width:16px;height:16px;color:var(--grn2)}
 .fact b{color:var(--grn2)}
 .fact-sat{margin-left:10px}
 .fact-wa{display:inline-flex;align-items:center;gap:8px}
@@ -67,15 +69,18 @@ h1 .stroke{color:var(--grn2)}
 .cat:hover .ph img{transform:scale(1.06)}
 .cat .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(14,20,14,.95))}
 .cat .bd{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.cat h3{font-size:21px;font-weight:900;text-transform:uppercase;font-style:italic}
+.cat h3{display:flex;align-items:center;gap:8px;font-size:21px;font-weight:900;text-transform:uppercase;font-style:italic}
+.cat h3 .ico{width:22px;height:22px;color:var(--grn2)}
 .cat p{color:var(--mut);font-size:15px;flex:1}
 .cat a{align-self:flex-start;color:var(--grn2);font-weight:900;text-transform:uppercase;font-size:14px;padding:10px 0;min-height:44px;display:inline-flex;align-items:center;gap:8px}
 .cat a .wa-ico{width:16px;height:16px}
 .cat a:hover{text-decoration:underline}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0;position:relative;z-index:1}
-.chip{border:2px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--ink);border-radius:999px;padding:13px 20px;font:inherit;font-weight:700;cursor:pointer;min-height:50px;transition:.2s}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--ink);border-radius:999px;padding:13px 18px;font:inherit;font-weight:700;cursor:pointer;min-height:50px;transition:.2s}
+.chip .ico{width:18px;height:18px}
 .chip:hover{border-color:var(--grn)}
 .chip.sel{background:var(--grn);border-color:var(--grn);color:#04150a}
+.chip.sel .ico{color:#04150a}
 .split{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
 .split .ph{border-radius:24px;overflow:hidden;border:1px solid var(--line)}
 .split .ph img{width:100%;height:100%;max-height:520px;object-fit:cover}
@@ -85,7 +90,12 @@ h1 .stroke{color:var(--grn2)}
 .hero .holiday-note{font-size:15px;color:#ffe28a;width:fit-content}
 .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:32px}
 .info .card{padding:26px}
-.info h3,.social-grid h3{font-family:"Archivo Narrow";letter-spacing:.16em;text-transform:uppercase;color:var(--grn2);font-size:14px;margin-bottom:12px}
+.info h3,.social-grid h3{display:flex;align-items:center;gap:8px;font-family:"Archivo Narrow";letter-spacing:.16em;text-transform:uppercase;color:var(--grn2);font-size:14px;margin-bottom:12px}
+.info h3 .ico,.social-grid h3 .ico{width:16px;height:16px}
+.ig-line{display:flex;align-items:center;gap:8px;font-size:17px;margin-top:10px}
+.ig-line a,.ig-foot{color:var(--grn2);font-weight:700}
+.ig-foot{display:inline-flex;align-items:center;gap:6px}
+.ig-line .ico,.ig-foot .ico{width:16px;height:16px}
 .hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:15.5px}
 .hours li:last-child{border:0}.hours b{white-space:nowrap}
 #openNow.is-closed{color:#fca5a5}
@@ -99,10 +109,12 @@ h1 .stroke{color:var(--grn2)}
 .map-box,.reel-box{margin-top:22px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a120a}
 .map-box iframe,.reel-box iframe{width:100%;border:0;display:block}
 .map-box iframe{height:340px}
-.reel-box iframe{height:480px}
+.reel-box{width:min(100%,280px);margin-left:auto;margin-right:auto}
+.reel-box iframe{height:390px}
 .reviews{margin-top:22px;background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:26px;padding:clamp(22px,4vw,32px);scroll-margin-top:calc(var(--topbar) + 12px)}
 .reviews-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
-.reviews h3{font-family:"Archivo Narrow";letter-spacing:.16em;text-transform:uppercase;color:var(--grn2);font-size:14px;margin-bottom:0}
+.reviews h3{display:flex;align-items:center;gap:8px;font-family:"Archivo Narrow";letter-spacing:.16em;text-transform:uppercase;color:var(--grn2);font-size:14px;margin-bottom:0}
+.reviews h3 .ico{width:16px;height:16px}
 .reviews-score{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
 .reviews-score b{font-size:28px;line-height:1;font-style:italic}
 .reviews-score span:last-child{color:var(--mut);font-size:14px}
@@ -157,7 +169,8 @@ footer{border-top:1px solid var(--line);padding:40px 0 30px;color:var(--mut);fon
   .reviews-head{align-items:flex-start}
   .hours li{font-size:15px}
   .map-box iframe{height:260px}
-  .reel-box iframe{height:420px}
+  .reel-box{width:min(100%,240px)}
+  .reel-box iframe{height:340px}
   footer{padding:28px 0 24px}
   .foot{flex-direction:column}
   .btn{width:100%;justify-content:center;min-height:50px;padding:12px 18px;font-size:13.5px}
