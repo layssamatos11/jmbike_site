@@ -8,7 +8,8 @@ Landing page moderna e interativa para a **JM Bike** (bicicletaria em Cuiabá �
 - **Quiz "Qual bike é pra você?"** em 3 etapas com barra de progresso, confete ao finalizar e mensagem pronta para o WhatsApp
 - **Catálogo por categoria** (Bikes, Infantil, Peças, Capacetes e roupas, Manutenção) com link direto para o WhatsApp
 - **Montador de orçamento de revisão** com seleção múltipla de serviços (chips) e prévia da mensagem
-- **Checklist de sinais de revisão** com veredito automático baseado na quantidade de itens marcados
+- **Aviso de revisão** no próprio orçamento, conforme a quantidade de sinais marcados
+- **Dias fechados e aviso de feriado** configuráveis em `js/data.js` (`closedDates` e `holidayNotice`)
 - **Informações da loja** (endereço com link para Google Maps, horários, WhatsApp e Instagram)
 - **Efeitos modernos**: barra de progresso de scroll, spotlight que segue o mouse, tilt 3D, ripple click, shimmer nos CTAs, stagger reveal e suporte a `prefers-reduced-motion`
 

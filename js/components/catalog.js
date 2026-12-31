@@ -9,7 +9,7 @@ export function initCatalog() {
     d.className = 'cat';
     d.style.setProperty('--d', `${i * 80}ms`);
     d.innerHTML =
-      `<div class="ph"><img loading="lazy" src="${c.img}" alt="${c.alt}"></div>` +
+      `<div class="ph"><img loading="lazy" src="${c.img}" alt="${c.alt}" style="object-position:${c.pos || 'center'}"></div>` +
       `<div class="bd"><h3>${c.t}</h3><p>${c.p}</p>` +
       `<a target="_blank" rel="noopener" href="${waLink(c.m)}">${WA_ICON}Consultar no WhatsApp</a></div>`;
     catsEl.appendChild(d);

@@ -1,4 +1,4 @@
-import { quizSteps, waLink } from '../data.js';
+import { quizSteps, quizRecommend, waLink } from '../data.js';
 import { burstConfetti } from './effects.js';
 
 export function initQuiz() {
@@ -9,6 +9,7 @@ export function initQuiz() {
   const back = document.getElementById('backBtn');
   const body = document.getElementById('quizBody');
   const result = document.getElementById('quizResult');
+  const recEl = document.getElementById('quizRec');
   const msgEl = document.getElementById('quizMsg');
   const sendEl = document.getElementById('quizSend');
   const againEl = document.getElementById('quizAgain');
@@ -46,11 +47,16 @@ export function initQuiz() {
       render();
     } else {
       bar.style.width = '100%';
+      const rec = quizRecommend(answers);
       const msg =
-        `Olá, JM Bike! 🚲 Fiz o teste no site e quero uma bike para ${answers.uso}.\n` +
+        `Olá, JM Bike! Fiz o teste no site e quero uma bike para ${answers.uso}.\n` +
         `• Quem pedala: ${answers.quem}\n` +
         `• Investimento: ${answers.faixa}\n` +
+        `• Sugestão do site: ${rec.title}\n` +
         `Pode me mostrar as opções que vocês têm?`;
+      if (recEl) {
+        recEl.innerHTML = `<b>${rec.title}</b><p>${rec.text}</p>`;
+      }
       msgEl.textContent = msg;
       sendEl.href = waLink(msg);
       body.style.display = 'none';
